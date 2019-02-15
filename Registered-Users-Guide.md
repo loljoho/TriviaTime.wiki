@@ -4,6 +4,14 @@ If you are a **Registered User**, you have special powers!  Namely: marking ques
 
 All of these commands can be used in `#trivia`, as well as via private message with **ainu**.  However, make sure you specify the `#trivia` channel name immediately after the command if you're doing the latter.
 
+### User Login
+
+By default, your hostmask should be registered with your username, and you won't need to login.  If you have problems however, use the following command with your username and password:
+```
+/msg ainu !user identify <username> <password>
+```
+With the `username` and `password` with which you should have been provided.
+
 ---
 
 ## Editing Questions with Substitution
