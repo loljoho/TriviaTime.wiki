@@ -4,11 +4,18 @@ If you are a **Registered User**, you have special powers!  Namely: marking ques
 
 All of these commands can be used in `#trivia`, as well as via private message with **ainu**.  However, make sure you specify the `#trivia` channel name immediately after the command if you're doing the latter.
 
+---
+
 ## Editing Questions with Substitution
 
 This method uses RegEx (Regular Expressions) to replace text.  It is CaSe SeNsItIvE, and special characters need to be escaped with a `\`, e.g. `\(` or `\)`.
 
-### Examples
+### Command
+```
+!report <round number> s/<original text>/<new text>
+```
+
+### Example
 
 **Original Question and Answer**
 ```
@@ -26,9 +33,18 @@ This method uses RegEx (Regular Expressions) to replace text.  It is CaSe SeNsIt
 <ainu> cars: Regex substitution detected: Question edited!
 ```
 
+---
+
 ## Editing Entire Questions
 
 This method defaults to the **question number** and not the round number, so use `!showround <round number>` to make sure you have the right number.
+
+### Command
+```
+!edit <question number> <new question text>*<new answer text>
+```
+
+### Example
 
 **Original Question and Answer**
 ```
@@ -51,6 +67,35 @@ This method defaults to the **question number** and not the round number, so use
 <ainu> cars: Success! Submitted edit for further review.
 ```
 
+---
+
 ## Marking Questions for Deletion
 
+This method simply flags a question for deletion.  You should supply the round number, as well as a short and succinct description as to why it should be deleted.
+
+### Command
+```
+!delete <round number> <reason>
+```
+
+### Examples
+```
+!delete 3827 seen where???
+!delete 90210 politically incorrect
+```
+
+---
+
 ## Reporting Questions
+
+This method simply flags a question for review.  Try to edit questions with substitution or edits, but if you're unsure, go ahead and use this command.
+
+### Command
+```
+!report <round number> <reason>
+```
+
+### Examples
+```
+!report 18476 outdated
+```
