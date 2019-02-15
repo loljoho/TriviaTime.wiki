@@ -98,6 +98,8 @@ This method simply flags a question for deletion.  You should supply the round n
 
 This method simply flags a question for review.  Try to edit questions with substitution or edits, but if you're unsure, go ahead and use this command.
 
+**NOTE: Please use this method as sparingly as possible, as it's the most difficult method with which to deal.  Try to use `!report` with substitution, `!delete`, or `!edit` whenever possible!**
+
 ### Command
 ```
 !report <round number> <reason>
