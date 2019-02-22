@@ -1,3 +1,5 @@
+**NOTE:** whenever you can, please use the `!delete` or RegEx replace form of `!report` instead of the regular `!report`, which takes longer to approve!
+
 # Registered Users Guide
 
 If you are a **Registered User**, you have special powers!  Namely: marking questions for deletion; adding new questions; and submitting edits for approval.
